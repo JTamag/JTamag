@@ -120,8 +120,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="34.35532994923858 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">432</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="34.434856175972925 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">433</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/4137</text>
                                 </svg>
                                 <span class="title">All</span>
@@ -138,8 +138,8 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge medium">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="28.939814814814817 329"/>
-                                    <text x="60" y="50" dominant-baseline="central">190</text>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="29.09212962962963 329"/>
+                                    <text x="60" y="50" dominant-baseline="central">191</text>
                                     <text x="60" y="80" dominant-baseline="central" class="secondary">/2160</text>
                                 </svg>
                                 <span class="title">Medium</span>
@@ -166,11 +166,11 @@
                     <div class="topics">
                         <div class="label fundamental"><span class="dot">⬤</span> Array <span class="count">x229</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Math <span class="count">x102</span></div>
-                        <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x98</span></div>
+                        <div class="label fundamental"><span class="dot">⬤</span> String <span class="count">x99</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Hash Table <span class="count">x72</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Sorting <span class="count">x56</span></div>
-                        <div class="label intermediate"><span class="dot">⬤</span> Greedy <span class="count">x48</span></div>
-                        <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x40</span></div>
+                        <div class="label intermediate"><span class="dot">⬤</span> Greedy <span class="count">x49</span></div>
+                        <div class="label advanced"><span class="dot">⬤</span> Dynamic Programming <span class="count">x41</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Two Pointers <span class="count">x38</span></div>
                         <div class="label fundamental"><span class="dot">⬤</span> Simulation <span class="count">x35</span></div>
                         <div class="label intermediate"><span class="dot">⬤</span> Bit Manipulation <span class="count">x34</span></div>
@@ -188,8 +188,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">Resulting String After Adjacent Removals</div>
-                            <div class="date">5 Dec 2026</div>
+                            <div class="title">Minimum Number of Food Buckets to Feed the Hamsters</div>
+                            <div class="date">7 Dec 2026</div>
                         </div>
                     </div>
                     <div class="field">
@@ -197,8 +197,8 @@
                             <path fill-rule="evenodd" d="M8 5.5a2.5 2.5 0 100 5 2.5 2.5 0 000-5zM4 8a4 4 0 118 0 4 4 0 01-8 0z"/>
                         </svg>
                         <div class="infos">
-                            <div class="title">First Matching Character From Both Ends</div>
-                            <div class="date">4 Dec 2026</div>
+                            <div class="title">Resulting String After Adjacent Removals</div>
+                            <div class="date">5 Dec 2026</div>
                         </div>
                     </div>
                 </section>
