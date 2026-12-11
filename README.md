@@ -1,13 +1,17 @@
-# Hi there, I'm João! 👋
-I'm a Computer Science and Engineering student at Instituto Superior Técnico.
-### About Me
-* I enjoy reading, playing strategy games, solving complex problems, and going to the gym.
-### Connect with Me
-* ✉️ **Email me** : jmtamagnini@gmail.com
-* 💼 [**Connect on LinkedIn**](https://www.linkedin.com/in/jo%C3%A3o-tamagnini-7392a2348/)
-## Metrics
-[![My Metrics](github-metrics.svg)](#)
-## Skills and Tools
-[![My Skills](https://skillicons.dev/icons?i=cpp,c,js,py,java,github,figma,html,css,git,linux)](https://skillicons.dev)
-## My contributions
-[![github-snake](https://raw.githubusercontent.com/JTamag/JTamag/output/github-snake-dark.svg)](#)
+# João Tamagnini
+3rd-year Computer Engineering student at Instituto Superior Técnico, Lisbon.
+Previously Platform Engineering Intern at iCapital (Rust, Tauri, React).
+Looking for software engineering roles starting 2027.
+
+### Projects
+- **[trading_model](https://github.com/JTamag/trading_model)**: does an ML ranker beat plain momentum after costs? Backtesting with reproducible, tracked experiments.
+- **[What2Watch](https://github.com/JTamag/What2Watch)** ([live](https://jtamag.github.io/What2Watch/)): TypeScript movie recommender with a nightly TMDB data pipeline and a leak-free offline evaluation against popularity and random baselines.
+- **[auto-docs-agent](https://github.com/JTamag/auto-docs-agent)**: LLM pipeline that turns merged PRs into technical docs, with a context gate and secret filtering.
+
+### LeetCode
+[![LeetCode stats and most used languages](github-metrics.svg)](https://leetcode.com/u/Tamag/)
+
+### Stack
+Python · TypeScript · Java · C/C++ · Rust · SQL · Docker · GitHub Actions
+
+jmtamagnini@gmail.com · [LinkedIn](https://www.linkedin.com/in/jo%C3%A3o-tamagnini-7392a2348/)
