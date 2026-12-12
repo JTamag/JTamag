@@ -6,7 +6,7 @@ Looking for software engineering roles starting 2027.
 ### Projects
 - **[trading_model](https://github.com/JTamag/trading_model)**: does an ML ranker beat plain momentum after costs? Backtesting with reproducible, tracked experiments.
 - **[What2Watch](https://github.com/JTamag/What2Watch)** ([live](https://jtamag.github.io/What2Watch/)): TypeScript movie recommender with a nightly TMDB data pipeline and a leak-free offline evaluation against popularity and random baselines.
-- **[auto-docs-agent](https://github.com/JTamag/auto-docs-agent)**: LLM pipeline that turns merged PRs into technical docs, with a context gate and secret filtering.
+- **[auto-docs-agent](https://github.com/JTamag/auto-docs-agent)**: LLM pipeline that drafts technical docs from merged PRs, with a context gate for low-information PRs.
 
 ### LeetCode
 [![LeetCode stats and most used languages](github-metrics.svg)](https://leetcode.com/u/Tamag/)
