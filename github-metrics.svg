@@ -21,12 +21,12 @@
                         <rect x="0" y="0" width="460" height="8" fill="white" rx="5"/>
                     </mask>
                     <rect mask="url(#languages-bar)" x="0" y="0" width="0" height="8" fill="#d1d5da"/>
-                    <rect mask="url(#languages-bar)" x="0" y="0" width="152.04610901365183" height="8" fill="#3178c6"/>
-                    <rect mask="url(#languages-bar)" x="152.04610901365183" y="0" width="129.04643918404844" height="8" fill="#3572A5"/>
-                    <rect mask="url(#languages-bar)" x="281.0925481977003" y="0" width="96.21957766899699" height="8" fill="#b07219"/>
-                    <rect mask="url(#languages-bar)" x="377.31212586669733" y="0" width="65.50052396606422" height="8" fill="#555555"/>
-                    <rect mask="url(#languages-bar)" x="442.8126498327615" y="0" width="12.229511491365328" height="8" fill="#f1e05a"/>
-                    <rect mask="url(#languages-bar)" x="455.0421613241268" y="0" width="4.957838675873157" height="8" fill="#3D6117"/>
+                    <rect mask="url(#languages-bar)" x="0" y="0" width="157.3568122750205" height="8" fill="#3178c6"/>
+                    <rect mask="url(#languages-bar)" x="157.3568122750205" y="0" width="129.42986198940946" height="8" fill="#3572A5"/>
+                    <rect mask="url(#languages-bar)" x="286.78667426442996" y="0" width="93.15717641172465" height="8" fill="#b07219"/>
+                    <rect mask="url(#languages-bar)" x="379.9438506761546" y="0" width="63.4158246584481" height="8" fill="#555555"/>
+                    <rect mask="url(#languages-bar)" x="443.35967533460274" y="0" width="11.840280190685327" height="8" fill="#f1e05a"/>
+                    <rect mask="url(#languages-bar)" x="455.1999555252881" y="0" width="4.800044474711957" height="8" fill="#3D6117"/>
                 </svg>
                 <div class="row fill-width">
                     <section>
@@ -38,8 +38,8 @@
                                 TypeScript
                             </div>
                             <small>
-                                <div>115 kB</div>
-                                <div>33.05%</div>
+                                <div>123 kB</div>
+                                <div>34.21%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -51,7 +51,7 @@
                             </div>
                             <small>
                                 <div>72.8 kB</div>
-                                <div>20.92%</div>
+                                <div>20.25%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -63,7 +63,7 @@
                             </div>
                             <small>
                                 <div>9.26 kB</div>
-                                <div>2.66%</div>
+                                <div>2.57%</div>
                             </small>
                         </div>
                     </section>
@@ -76,8 +76,8 @@
                                 Python
                             </div>
                             <small>
-                                <div>97.7 kB</div>
-                                <div>28.05%</div>
+                                <div>101 kB</div>
+                                <div>28.14%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -89,7 +89,7 @@
                             </div>
                             <small>
                                 <div>49.6 kB</div>
-                                <div>14.24%</div>
+                                <div>13.79%</div>
                             </small>
                         </div>
                         <div class="field language details">
@@ -101,7 +101,7 @@
                             </div>
                             <small>
                                 <div>3.75 kB</div>
-                                <div>1.08%</div>
+                                <div>1.04%</div>
                             </small>
                         </div>
                     </section>
@@ -120,9 +120,9 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge all">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="34.715008431703204 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="34.706647398843934 329"/>
                                     <text x="60" y="50" dominant-baseline="central">438</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4151</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/4152</text>
                                 </svg>
                                 <span class="title">All</span>
                             </div>
@@ -147,9 +147,9 @@
                             <div class="category column">
                                 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 120 120" width="50" height="50" class="gauge hard">
                                     <circle class="gauge-base" r="53" cx="60" cy="60"/>
-                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="9.18444666001994 329"/>
+                                    <circle class="gauge-arc" transform="rotate(-90 60 60)" r="53" cx="60" cy="60" stroke-dasharray="9.175298804780876 329"/>
                                     <text x="60" y="50" dominant-baseline="central">28</text>
-                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1003</text>
+                                    <text x="60" y="80" dominant-baseline="central" class="secondary">/1004</text>
                                 </svg>
                                 <span class="title">Hard</span>
                             </div>
